@@ -32,6 +32,11 @@ bool isPalindrome(string s) {
      
     return ok;
 }
+
+bool validPalindrome(string s) {
+     
+}
+
 int32_t main(){
     string s = "A man, a plan, a canal: Panama";
 
