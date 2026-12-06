@@ -160,3 +160,5 @@
 # 4. https://leetcode.com/problems/string-compression/description/
 
 # 5. https://leetcode.com/problems/valid-palindrome-ii/description/
+
+# 6. https://neetcode.io/problems/valid-word-abbreviation
