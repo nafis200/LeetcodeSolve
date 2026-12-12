@@ -166,3 +166,17 @@
 # Stack
 
 # 1. https://leetcode.com/problems/asteroid-collision
+
+# 2. https://leetcode.com/problems/basic-calculator-ii/description/
+
+# 3. https://leetcode.com/problems/car-fleet/description/
+
+# 4. https://leetcode.com/problems/decode-string/description/
+
+# 5. https://leetcode.com/problems/largest-rectangle-in-histogram/description/
+
+# 6. https://leetcode.com/problems/maximum-frequency-stack/description/
+
+# 7. https://leetcode.com/problems/min-stack/description/
+
+# 8. https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced/description/
