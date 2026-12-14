@@ -180,3 +180,5 @@
 # 7. https://leetcode.com/problems/min-stack/description/
 
 # 8. https://leetcode.com/problems/minimum-number-of-swaps-to-make-the-string-balanced/description/
+
+# 9. https://leetcode.com/problems/remove-duplicate-letters/description/
