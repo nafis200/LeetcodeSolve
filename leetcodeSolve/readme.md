@@ -195,3 +195,5 @@
 # 4. https://leetcode.com/problems/find-peak-element/description/
 
 # 5. https://leetcode.com/problems/insert-interval/description/
+
+# 6. https://leetcode.com/problems/median-of-two-sorted-arrays/description/
