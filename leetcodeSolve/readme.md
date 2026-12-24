@@ -197,3 +197,11 @@
 # 5. https://leetcode.com/problems/insert-interval/description/
 
 # 6. https://leetcode.com/problems/median-of-two-sorted-arrays/description/
+
+# 7. https://leetcode.com/problems/search-in-rotated-sorted-array/description/
+
+# 8. https://leetcode.com/problems/search-a-2d-matrix/description/
+
+# 9. https://leetcode.com/problems/single-element-in-a-sorted-array/description/
+
+# 10. https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/description/
