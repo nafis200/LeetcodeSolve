@@ -212,3 +212,13 @@
 # STL
 
 # 1. https://neetcode.io/problems/string-encode-and-decode/question
+
+# 2. https://leetcode.com/problems/first-missing-positive/description/
+
+# 3. https://leetcode.com/problems/longest-consecutive-sequence/description/
+
+# 4. https://www.hellointerview.com/community/questions/moving-average-stream/cm5eh7nri04wm838ohohaia3c
+
+# 5. https://leetcode.com/problems/next-greater-element-i/description/
+
+# 6. https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/description/
