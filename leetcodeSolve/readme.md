@@ -228,3 +228,5 @@
 # Sliding window
 
 # 1. https://leetcode.com/problems/find-all-anagrams-in-a-string/description/
+
+# 2. https://leetcode.com/problems/longest-substring-without-repeating-characters/description/

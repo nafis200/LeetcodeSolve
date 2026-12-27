@@ -37,3 +37,39 @@ int32_t main(){
         cout << i << " ";
     }
 }
+
+
+int totalFruit(vector<int>& fruits) {
+    int n = fruits.size();
+    unordered_map<int,int>mp;
+    int ans = 0;
+    if(fruits.size() < 2){
+        return fruits.size();
+    }
+    for(int i = 0; i < 2; i++){
+        mp[fruits[i]]++;
+    }
+    for(auto it : mp){
+         ans += it.second;
+    }
+    int j = 0;
+    for(int i = 2; i < n; i++){
+        mp[fruits[i]]++;
+        while(mp.size() > 2){
+            mp[fruits[j]]--;
+            if(mp[fruits[j]] == 0){
+                mp.erase(fruits[j]);
+            }
+            j++;
+            
+        }
+        int cnt = 0;
+         for(auto i : mp){
+                cnt += i.second;
+            }
+            ans = max(ans, cnt);
+    }
+    return ans;
+}
+
+
