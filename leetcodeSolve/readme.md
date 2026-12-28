@@ -232,3 +232,12 @@
 # 2. https://leetcode.com/problems/longest-substring-without-repeating-characters/description/
 
 # 3. https://leetcode.com/problems/minimum-size-subarray-sum/description/
+
+
+# Heap and Queue
+
+# 1. https://leetcode.com/problems/find-median-from-data-stream/description/
+
+# 2. https://leetcode.com/problems/maximum-subsequence-score/description/
+
+# 3. https://leetcode.com/problems/top-k-frequent-words/description/
